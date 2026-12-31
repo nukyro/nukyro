@@ -1,31 +1,34 @@
 <pre align="center" title="nukyro">
-        █             &#32;
-█▀▄ █ █ █▄▀ █ █ █▀▀ █▀█
-█ █ █▄█ █▀▄ ▀▀█ █   █▄█
-            ▀▀▀       &#32;
+          █                &#32;
+█▀▄  █ █  █▄▀  █ █  █▀▀  █▀█
+█ █  █▄█  █▀▄  ▀▀█  █    █▄█
+               ▀▀▀         &#32;
 </pre>
 
 <p align="center">
-  I’m <strong>nukyro</strong>. I make Windows utilities and small games.
+  <samp>C# &nbsp; / &nbsp; WPF &nbsp; / &nbsp; PowerShell</samp>
 </p>
+
+<h2 align="center">BF6 Server Picker &nbsp;<sup><a href="https://github.com/nukyro/bf6-server-picker/releases/tag/v1.0.0"><code>v1.0.0</code></a></sup></h2>
+
 <p align="center">
-  <samp>C# · WPF · PowerShell · Python · Pygame</samp>
+  A portable Windows app for Battlefield 6.<br>
+  Choose from <strong>24 locations</strong> across <strong>7 regions</strong>, compare ping and find open Portal servers.
 </p>
 
-## [BF6 Server Picker](https://github.com/nukyro/bf6-server-picker) <sup><a href="https://github.com/nukyro/bf6-server-picker/releases/tag/v1.0.0"><code>v1.0.0</code></a></sup>
+<p align="center">
+  <strong><a href="https://github.com/nukyro/bf6-server-picker/releases/latest/download/BF6-Server-Picker-Windows.zip">↓ Download for Windows</a></strong>
+  &nbsp; · &nbsp; <a href="https://github.com/nukyro/bf6-server-picker#quick-start">Quick start</a>
+  &nbsp; · &nbsp; <a href="https://github.com/nukyro/bf6-server-picker">Source code</a>
+</p>
 
-Choose from 24 matchmaking locations in Battlefield 6. Compare AWS latency, find a Portal server with open slots and save your favorites. Runs on Windows without installation.
+<details>
+<summary><strong>How the picker works</strong></summary>
 
-**[Download for Windows](https://github.com/nukyro/bf6-server-picker/releases/latest/download/BF6-Server-Picker-Windows.zip)** &nbsp; · &nbsp; [Quick start](https://github.com/nukyro/bf6-server-picker#quick-start) &nbsp; · &nbsp; [Source code](https://github.com/nukyro/bf6-server-picker/tree/main/src)
+- [Latency checks](https://github.com/nukyro/bf6-server-picker/blob/main/src/LatencyProbe.cs) measure round-trip time to AWS endpoints. In-game ping can differ.
+- [Matchmaking filters](https://github.com/nukyro/bf6-server-picker/blob/main/src/MatchmakingFilter.ps1) use Windows Firewall rules scoped to outbound UDP traffic from `bf6.exe`.
+- [In-game readings](https://github.com/nukyro/bf6-server-picker/blob/main/src/ServerBrowserOcr.ps1) use Windows OCR to read ping locally from the visible server list.
 
-## Pygame projects
+[Build and test](https://github.com/nukyro/bf6-server-picker#build-from-source) &nbsp; · &nbsp; [Report a bug](https://github.com/nukyro/bf6-server-picker/issues/new/choose)
 
-**[DogGo](https://github.com/nukyro/doggo-eng)**<br>
-Use a picture and a Russian prompt to choose the right English translation from four options.
-
-**[Space Invaders](https://github.com/nukyro/Proba-Space-Invaders)**<br>
-One life against waves of cats, foxes and raccoons. Each wave adds three enemies. SQLite saves your high score.
-
----
-
-<p align="center"><a href="https://github.com/nukyro?tab=repositories">All repositories ↗</a></p>
+</details>
