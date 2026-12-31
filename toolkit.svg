@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="96" role="img" aria-labelledby="title">
+  <title id="title">Desktop development with C#, .NET and WPF. Automation with PowerShell. Game development with Python and Pygame.</title>
+  <style>
+    rect { fill: #17191f }
+    text { font: 600 20px "Segoe UI", Arial, sans-serif; fill: #f7f6ee }
+    .label { font: bold 13px Consolas, monospace; fill: #ffd364; letter-spacing: 1.6px }
+    .compact { display: none }
+    @media (max-width: 680px) {
+      .wide { display: none }
+      .compact { display: inline }
+      text { font-size: 15px }
+      .label { font-size: 12px; letter-spacing: 1.1px }
+    }
+    @media (max-width: 270px) {
+      text { font-size: 13px }
+      .label { font-size: 10px; letter-spacing: .5px }
+    }
+  </style>
+  <g class="wide">
+    <svg x="0" width="32.5%" height="96">
+      <rect width="100%" height="96" rx="8"/>
+      <text x="20" y="33" class="label">DESKTOP</text>
+      <text x="19" y="67">C# · .NET · WPF</text>
+    </svg>
+    <svg x="33.75%" width="32.5%" height="96">
+      <rect width="100%" height="96" rx="8"/>
+      <text x="20" y="33" class="label">AUTOMATION</text>
+      <text x="19" y="67">PowerShell</text>
+    </svg>
+    <svg x="67.5%" width="32.5%" height="96">
+      <rect width="100%" height="96" rx="8"/>
+      <text x="20" y="33" class="label">GAME DEV</text>
+      <text x="19" y="67">Python · Pygame</text>
+    </svg>
+  </g>
+  <g class="compact">
+    <rect width="100%" height="96" rx="8"/>
+    <text x="5%" y="24" class="label">DESKTOP</text>
+    <text x="5%" y="52" class="label">AUTOMATION</text>
+    <text x="5%" y="80" class="label">GAME DEV</text>
+    <g text-anchor="end">
+      <text x="95%" y="25">C# · .NET · WPF</text>
+      <text x="95%" y="53">PowerShell</text>
+      <text x="95%" y="81">Python · Pygame</text>
+    </g>
+  </g>
+</svg>
