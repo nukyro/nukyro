@@ -1,17 +1,13 @@
-<p><img src="wordmark.svg" alt="nukyro" width="100%"></p>
+## About me
 
-I build portable Windows apps, automate routine tasks and make 2D games.
+I build portable Windows apps, write scripts to automate builds and tests, and make 2D games.
 
-<p><img src="toolkit.svg" width="100%" height="96" alt="Desktop development with C#, .NET and WPF. Automation with PowerShell. Game development with Python and Pygame."></p>
+`C#` `.NET` `WPF` `PowerShell` `Python` `Pygame`
 
-<h2>Selected projects</h2>
+## Selected projects
 
-<h3><a href="https://github.com/nukyro/bf6-server-picker">BF6 Server Picker</a>&nbsp;·&nbsp;<a href="https://github.com/nukyro/bf6-server-picker/releases/tag/v1.0.0">v1.0.0</a></h3>
+### [BF6 Server Picker](https://github.com/nukyro/bf6-server-picker) · [v1.0.0](https://github.com/nukyro/bf6-server-picker/releases/tag/v1.0.0)
 
 Choose from 24 locations, compare ping and browse Battlefield 6 Portal servers.
 
-<p>
-  <strong><a href="https://github.com/nukyro/bf6-server-picker/releases/latest/download/BF6-Server-Picker-Windows.zip">↓ Download ZIP</a></strong>
-  · <a href="https://github.com/nukyro/bf6-server-picker#quick-start">Guide</a>
-  · <a href="https://github.com/nukyro/bf6-server-picker/tree/main/src">Source</a>
-</p>
+**[Download ZIP](https://github.com/nukyro/bf6-server-picker/releases/latest/download/BF6-Server-Picker-Windows.zip)** &nbsp; · &nbsp; [Guide](https://github.com/nukyro/bf6-server-picker#quick-start) &nbsp; · &nbsp; [Source](https://github.com/nukyro/bf6-server-picker/tree/main/src)
