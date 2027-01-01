@@ -1,4 +1,4 @@
-<h2 align="center">Windows apps &amp; automation</h2>
+<h2 align="center">About me</h2>
 
 <p align="center">
   I build portable desktop tools and write scripts to test and package them.
