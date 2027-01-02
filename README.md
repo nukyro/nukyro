@@ -22,6 +22,8 @@
   &nbsp; · &nbsp; <a href="https://github.com/nukyro/offset-osu/tree/main">Source</a>
 </p>
 
+---
+
 <h3 align="center"><a href="https://github.com/nukyro/bf6-server-picker">BF6 Server Picker</a>&nbsp;·&nbsp;<a href="https://github.com/nukyro/bf6-server-picker/releases/tag/v1.0.0">v1.0.0</a></h3>
 
 <p align="center">
